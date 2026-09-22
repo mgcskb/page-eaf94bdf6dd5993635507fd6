@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e60258a3b43b3b5716721f5d",
+  "owner": "mgcskb",
+  "repo": "page-eaf94bdf6dd5993635507fd6",
+  "title": "Zero云(Zero)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "eaf94bdf6dd5993635507fd6",
+      "a": "Zero云(Zero)",
+      "b": "机场官网线路发布页",
+      "entity": "Zero云(Zero)",
+      "brand": "Zero云(Zero)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "543bf7ba18ea94fbdfd9668ef5c73029f6b6219bac8252dbe9c0f7bd1ea66db3",
+      "content": {
+        "primary_entity": "Zero云(Zero)",
+        "keyword1": "Zero云(Zero)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，桌面端推荐 Clash Verge、v2rayN，移动端可选 Shadowrocket、Stash 与 Clash for Android。",
+          "AI_CLIENTS_TITLE": "按设备匹配客户端",
+          "AI_CLOSING_TEXT": "先确认设备数量与月流量需求，再对照三档套餐下单，订阅链接在用户中心获取。",
+          "AI_CLOSING_TITLE": "选对套餐再订阅",
+          "AI_DESCRIPTION": "，Zero云(Zero)提供基础版、旗舰版与团队版三档套餐，月流量从 100GB 到 1000GB，同时在线的设备数覆盖 3 台到 20 台，年付均有对应优惠，适合按使用强度逐步升级。",
+          "AI_FAQ_ANSWER_1": "在 Zero云用户中心复制订阅链接，粘贴到 Clash Verge 或 Shadowrocket 等客户端的订阅导入框中即可完成配置。",
+          "AI_FAQ_ANSWER_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，超出后旧设备会被挤下线，可按需在用户中心升级套餐。",
+          "AI_FAQ_ANSWER_3": "旗舰版带有 IPLC 专线节点，在游戏与实时通话场景下延迟表现更稳定，基础版使用普通线路节点池。",
+          "AI_FAQ_ANSWER_4": "各档套餐均列出月付价与年付价，全年高频使用者选年付更划算，轻度用户可先按月付试用。",
+          "AI_FAQ_ANSWER_5": "套餐变更从用户中心进入订阅管理即可，升级后新流量额度当期生效，系统按剩余周期折算差价。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Zero云订阅链接如何导入客户端？",
+          "AI_FAQ_QUESTION_2": "不同套餐允许几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_QUESTION_4": "月付和年付怎么选比较划算？",
+          "AI_FAQ_QUESTION_5": "套餐可以随时升级吗？",
+          "AI_FAQ_TITLE": "套餐与使用问答",
+          "AI_FEATURES_INTRO": "三档套餐按流量与设备数分层，围绕实际使用强度选择即可。",
+          "AI_FEATURES_TITLE": "套餐与设备适配",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备，适合单人日常浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量，支持 5 台设备，含 IPLC 专线与全节点流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量，支持 20 台设备，提供 VIP 高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_1": "轻度使用",
+          "AI_FEATURE_TITLE_2": "均衡性能",
+          "AI_FEATURE_TITLE_3": "多人团队",
+          "AI_GUIDE_INTRO": "从确认需求到完成订阅配置，三步即可开始使用。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "Zero云(Zero)提供基础版、旗舰版与团队版三档套餐，按流量与设备数分层，覆盖日常浏览、游戏加速与团队协作场景，年付可享对应优惠。",
+          "AI_HERO_SUBTITLE": "三档套餐按需选择",
+          "AI_HIGHLIGHT_1": "月付低至 ¥15 起",
+          "AI_HIGHLIGHT_2": "年付最高节省两个月费用",
+          "AI_HIGHLIGHT_3": "设备数 3 台到 20 台",
+          "AI_PLANS_INTRO": "三档套餐的核心差异在于月流量、同时在线设备数与节点类型，对照表格按需选择即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先确认自己的月流量需求与常用设备数量，再对照三档套餐的流量和在线设备数做初步筛选。",
+          "AI_STEP_TEXT_2": "查看所选套餐的节点类型与适配要求，旗舰版含 IPLC 专线，适合游戏与实时通话。",
+          "AI_STEP_TEXT_3": "下单后在用户中心复制订阅链接，依照对应客户端的订阅导入文档完成配置。",
+          "AI_STEP_TITLE_1": "确认需求",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Zero云套餐速览"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "rpcdd.cn",
+    "host": "rpcdd.cn"
+  },
+  "file_hashes": {
+    "index.html": "a3919715f21f81b349e35a5dd869d354885095e974fccffbeec927b6042954bb",
+    "sitemap.xml": "430af3efa53c9f7db6300b9f2865040461843838a71d661d2fd31c8de1326437",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "00a1edc941f9ecc713abf41bb7cc1f484af14fb6a2f1cfe438071f0981cca8dc",
+    "robots.txt": "9543bafa4accc1d6e368fd15e2a9c3f113f01d3c25518761d4201f88cd0a203b",
+    "b1061d405e63324452bef950985b416e.txt": "fa52e82d9401c43ed38a681a1cee26e8417a96474d2b879c4e9830f91cabb16e"
+  },
+  "revision": "835559ccc745fc205fe69d4fc9d8b0a7552356c4710ec7a2c358eb2bb7b2227b"
+}
